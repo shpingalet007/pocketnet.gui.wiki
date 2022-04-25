@@ -1,3 +1,8 @@
+***
+###### Language: [English](#) | [Русский](https://github.com/Shpingalet007/pocketnet.gui/wiki/%D0%A1%D1%82%D1%80%D1%83%D0%BA%D1%82%D1%83%D1%80%D0%B0-%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%82%D0%B0-%E2%80%A3-%D0%9F%D0%B0%D0%BF%D0%BA%D0%B0-JS)
+###### Revision: [` 728e66d `](https://github.com/Shpingalet007/pocketnet.gui/commit/728e66d716ba50839a42a0efd2bb8dcdae0fed14) (25 april 2022)
+***
+
 ## Folders
 * **/electron** - here is located some electron-only code.
 * **/lib** - some specific scripts from project init.
