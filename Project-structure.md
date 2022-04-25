@@ -9,7 +9,7 @@ The project has a complex and complicated structure with many irregularities. At
 ### Folder description
 ### Code and scripts
 * **/components** - Web page components. Sorted into their folders and containing both HTML model and JS logic.
-* **/js** - JS application scripts. Absolutely all application logic is concentrated in this folder. In the future, a separate wiki page will be created with a description of all the files and folders inside it.
+* **[/js](https://github.com/Shpingalet007/pocketnet.gui/wiki/Project-structure-%E2%80%A3-JS-folder)** - JS application scripts. Absolutely all application logic is concentrated in this folder. In the future, a separate wiki page will be created with a description of all the files and folders inside it.
 * **/php** - PHP scripts for the site. The exact purpose is unknown and will be updated later.
 * **/proxy16** - traffic proxy module. Formed as a separate module and is recommended to be separated from the project or included as a component in the application.
 
