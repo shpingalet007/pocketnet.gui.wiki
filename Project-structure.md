@@ -1,3 +1,8 @@
+***
+###### Language: [Russian](https://github.com/Shpingalet007/pocketnet.gui/wiki/%D0%A1%D1%82%D1%80%D1%83%D0%BA%D1%82%D1%83%D1%80%D0%B0-%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%82%D0%B0) | [English](https://github.com/Shpingalet007/pocketnet.gui/wiki/Project-structure)
+###### Revision: [` 728e66d `](https://github.com/Shpingalet007/pocketnet.gui/commit/728e66d716ba50839a42a0efd2bb8dcdae0fed14) (23 april 2022)
+***
+
 ## Note
 The project has a complex and complicated structure with many irregularities. At the moment, the purpose of this section is to describe the role of a particular file in the project for future restructuring and refactoring. The list may not be complete or accurate. The owner of the fork does not take any responsibility for the material described.
 
